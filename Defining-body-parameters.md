@@ -3,7 +3,7 @@ The full list of NAIF ID's is found at: https://naif.jpl.nasa.gov/pub/naif/toolk
 
 ### Gravitational parameter
 The gravitational parameter GM, in km**3/s**2, is called by the function ```get_gm()```. For example, the following code returns the GM values of the Earth (NAIF ID "399") and the Moon (NAIF ID "301"): 
-```
+```python
 import polaris.SolarSystemConstants as sscs
 
 gms = sscs.get_gm("399", "301")
