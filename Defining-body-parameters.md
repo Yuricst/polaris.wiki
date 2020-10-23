@@ -9,6 +9,7 @@ gms = sscs.get_gm("399", "301")
 print(gms)
 # [398600.435436096, 4902.800066163796]
 ```
+The GM data come from the de431.tpc SPICE kernel, which is embedded inside `polaris/SolarSystemConstants/_get_gm.py`. The de431.tpc kernel can be found at: https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/
 
 Similarly, the semi-major axis may be accessed by the function `get_semiMajorAxes()`. Again, for the Earth-Moon case, 
 ```python
@@ -31,4 +32,4 @@ The function `get_cr3bp_param()` returns the object `param_earth_moon` with entr
     param_earth_moon.mstar    # canonical value of GM, km**3/sec**2
     param_earth_moon.m2_soi   # sphere-of-influence of second body in a two-body sense
 ```
-
+The semi-major axes information are taken from the NASA planetary factsheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/
